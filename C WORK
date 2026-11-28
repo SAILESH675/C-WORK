@@ -1,0 +1,18 @@
+#include<stdio.h>
+int main()
+{int mark;
+scanf("%d",&mark);
+if (mark>=90)
+printf("O GRADE");
+else if (mark>=80)
+printf("A GRADE);
+else if (mark>=70)
+printf("B GRADE");
+else if (mark>=60)
+printf("C GRADE");
+else if (mark>=50)
+printf("D GRADE");
+else 
+printf("FAIL");
+return 0;
+}
